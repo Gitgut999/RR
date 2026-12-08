@@ -1,0 +1,258 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ba879b52f4b094f8d95fc2dde4f0cb, type: 3}
+  m_Name: xtremefreddy-game-music-loop-20-156390
+  m_EditorClassIdentifier: Assembly-CSharp::SongChart
+  songTitle: Xtremefreddy Game Music Loop 20
+  difficulty: 
+  level: 0
+  audioFile: Songs/xtremefreddy-game-music-loop-20-156390.mp3
+  bpm: 137.005
+  lengthMs: 31608
+  beatOffsetMs: 22.544575
+  bossStartMs: 12477
+  bossEndMs: 27315
+  bossChargeMs: 84440000e35f0000
+  composed: 1
+  notes:
+  - timeMs: 2650
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 3088
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 3526
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 3964
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 4402
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 4840
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 5278
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 5716
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 6154
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 6592
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 7030
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 7468
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 7905
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 8343
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 8781
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 9219
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 9657
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 10095
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 10533
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 10971
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 11409
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 11847
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 12285
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 14037
+    lane: 1
+    type: 1
+    holdMs: 657
+  - timeMs: 14475
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 15350
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 15788
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 16226
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 16445
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 16664
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 17102
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 17540
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 17978
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 18197
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 18416
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 18854
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 19292
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 19730
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 19949
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 20168
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 20606
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 21044
+    lane: 1
+    type: 1
+    holdMs: 1095
+  - timeMs: 21482
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 21920
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 22795
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 23233
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 23452
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 23671
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 24109
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 24547
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 24985
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 25204
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 25423
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 25861
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 26299
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 26737
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 26956
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 27175
+    lane: 1
+    type: 0
+    holdMs: 0

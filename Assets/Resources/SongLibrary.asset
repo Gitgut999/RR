@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56de34733d855b447bce6738263b3592, type: 3}
+  m_Name: SongLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SongLibrary
+  charts:
+  - {fileID: 11400000, guid: 51050bc5a23f2e944aaf260c244f19ad, type: 2}
+  - {fileID: 11400000, guid: 077b1825e204b0a4192796728681aff2, type: 2}
+  - {fileID: 11400000, guid: 48684d19d1b29a64aa0ef0ead3132dc0, type: 2}
+  - {fileID: 11400000, guid: 2d58f7d47b4581d46904939234cc5cbe, type: 2}

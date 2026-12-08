@@ -1,0 +1,1430 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ba879b52f4b094f8d95fc2dde4f0cb, type: 3}
+  m_Name: Magical_Wonderland
+  m_EditorClassIdentifier: Assembly-CSharp::SongChart
+  songTitle: Magical Wonderland
+  difficulty: 
+  level: 0
+  audioFile: Songs/Magical Wonderland.mp3
+  bpm: 159.999
+  lengthMs: 141960
+  beatOffsetMs: 353.17786
+  bossStartMs: 110169
+  bossEndMs: 136619
+  bossChargeMs: e1cb01002de901009d000200
+  composed: 1
+  notes:
+  - timeMs: 2978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 3353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 3728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 4103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 4478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 4853
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 5228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 5603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 5978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 6353
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 6728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 7103
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 7478
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 7853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 8228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 8603
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 8978
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 9353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 9728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 10103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 10478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 10853
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 11228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 11603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 11978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 12353
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 12728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 13103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 13478
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 13853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 14228
+    lane: 0
+    type: 2
+    holdMs: 0
+  - timeMs: 14228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 14603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 15166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 15353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 15728
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 16103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 16478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 16853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 17041
+    lane: 0
+    type: 1
+    holdMs: 1125
+  - timeMs: 17416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 17791
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 18728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 19103
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 19478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 19853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 20228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 20603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 20978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 21353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 21541
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 21728
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 22103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 22478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 22853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 23041
+    lane: 0
+    type: 1
+    holdMs: 562
+  - timeMs: 23416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 23978
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 24353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 24728
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 25103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 25478
+    lane: 1
+    type: 3
+    holdMs: 0
+  - timeMs: 25853
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 26228
+    lane: 1
+    type: 4
+    holdMs: 1500
+  - timeMs: 28103
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 28478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 28853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 29041
+    lane: 0
+    type: 1
+    holdMs: 937
+  - timeMs: 29416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 29603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 29791
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 30353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 30728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 31103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 31291
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 31478
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 31853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 32228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 32416
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 32603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 32978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 33166
+    lane: 0
+    type: 1
+    holdMs: 1125
+  - timeMs: 33541
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 33728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 33916
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 34103
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 34853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 35228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 35603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 35791
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 35978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 36353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 36541
+    lane: 1
+    type: 1
+    holdMs: 1125
+  - timeMs: 37103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 37478
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 38228
+    lane: 0
+    type: 2
+    holdMs: 0
+  - timeMs: 38228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 38603
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 38978
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 39166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 39353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 39728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 40103
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 40478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 40853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 41228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 41603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 41978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 42541
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 42728
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 43103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 43478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 44041
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 44228
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 44603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 44978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 45541
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 45728
+    lane: 1
+    type: 1
+    holdMs: 750
+  - timeMs: 46853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 47228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 47603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 47978
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 48166
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 48166
+    lane: 1
+    type: 2
+    holdMs: 0
+  - timeMs: 48728
+    lane: 1
+    type: 4
+    holdMs: 1500
+  - timeMs: 50603
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 50978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 51353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 51728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 52103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 52291
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 52853
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 53228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 53603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 54166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 54353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 54728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 55103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 55666
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 55853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 56041
+    lane: 0
+    type: 1
+    holdMs: 1125
+  - timeMs: 56416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 56603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 56791
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 56978
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 57728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 58103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 58291
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 58853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 59228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 59603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 60166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 60353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 60728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 61103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 61666
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 61853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 62041
+    lane: 0
+    type: 1
+    holdMs: 1125
+  - timeMs: 62416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 62603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 62791
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 63728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 64103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 64291
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 64853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 65228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 65603
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 66166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 66353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 66728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 67103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 67666
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 67853
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 68041
+    lane: 0
+    type: 1
+    holdMs: 937
+  - timeMs: 68416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 68603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 68791
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 69353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 69728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 70103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 70291
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 70853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 71228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 71603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 72166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 72353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 72728
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 73103
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 73478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 73853
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 74228
+    lane: 1
+    type: 4
+    holdMs: 1500
+  - timeMs: 76103
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 76478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 76853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 77228
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 77603
+    lane: 0
+    type: 2
+    holdMs: 0
+  - timeMs: 77603
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 77978
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 78353
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 78728
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 79103
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 79478
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 79853
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 80041
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 80228
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 80603
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 80979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 81354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 81729
+    lane: 1
+    type: 1
+    holdMs: 937
+  - timeMs: 82104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 82479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 83229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 83604
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 83979
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 84354
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 84729
+    lane: 1
+    type: 1
+    holdMs: 562
+  - timeMs: 85104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 85854
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 86041
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 86229
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 86604
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 86979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 87354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 87729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 88104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 88479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 88854
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 89229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 89604
+    lane: 0
+    type: 2
+    holdMs: 0
+  - timeMs: 89604
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 89979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 90354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 90729
+    lane: 0
+    type: 1
+    holdMs: 562
+  - timeMs: 91104
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 91104
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 91854
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 92041
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 92229
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 92604
+    lane: 1
+    type: 3
+    holdMs: 0
+  - timeMs: 92979
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 93354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 93729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 94104
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 94479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 94854
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 95229
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 95604
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 95979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 96354
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 96729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 97104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 97479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 97854
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 98041
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 98229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 98604
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 98979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 99354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 99729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 100104
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 100104
+    lane: 1
+    type: 2
+    holdMs: 0
+  - timeMs: 100479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 100854
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 101229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 101604
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 101979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 102354
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 102729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 103104
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 103479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 103854
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 104229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 104604
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 104979
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 105354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 105729
+    lane: 1
+    type: 1
+    holdMs: 937
+  - timeMs: 107229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 107416
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 107979
+    lane: 1
+    type: 3
+    holdMs: 0
+  - timeMs: 108729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 109479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 111729
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 111729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 112104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 112479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 112854
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 113041
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 113229
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 113604
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 113979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 114354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 114541
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 114729
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 115104
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 115479
+    lane: 0
+    type: 2
+    holdMs: 0
+  - timeMs: 115479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 115854
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 116041
+    lane: 0
+    type: 1
+    holdMs: 938
+  - timeMs: 116416
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 116604
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 116791
+    lane: 0
+    type: 5
+    holdMs: 0
+  - timeMs: 117729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 118479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 118854
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 119041
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 119229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 119604
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 119979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 120354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 120541
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 120729
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 121104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 121479
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 121854
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 122041
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 122229
+    lane: 1
+    type: 1
+    holdMs: 1687
+  - timeMs: 124479
+    lane: 1
+    type: 3
+    holdMs: 0
+  - timeMs: 125229
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 125979
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 126166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 126354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 126729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 127104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 127479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 127666
+    lane: 1
+    type: 1
+    holdMs: 1125
+  - timeMs: 128229
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 128604
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 129166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 129354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 129729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 130104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 130479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 130666
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 131229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 131979
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 132166
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 132354
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 132729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 133104
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 133479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 133666
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 133854
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 134229
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 134604
+    lane: 0
+    type: 3
+    holdMs: 0
+  - timeMs: 134979
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 135354
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 135541
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 135729
+    lane: 1
+    type: 0
+    holdMs: 0
+  - timeMs: 136104
+    lane: 1
+    type: 5
+    holdMs: 0
+  - timeMs: 136479
+    lane: 0
+    type: 0
+    holdMs: 0
+  - timeMs: 136479
+    lane: 1
+    type: 0
+    holdMs: 0
